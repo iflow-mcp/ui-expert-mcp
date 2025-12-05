@@ -1,5 +1,5 @@
 {
-  "name": "@reallygood83/ui-expert-mcp",
+  "name": "@iflow-mcp/ui-expert-mcp",
   "version": "1.0.0",
   "description": "A Model Context Protocol (MCP) server for UI/UX design improvements and professional frontend development",
   "main": "dist/index.js",
